@@ -1,0 +1,28 @@
+spring:
+  application:
+    name: AiAgentChat
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/aijob?useSSL=false&serverTimezone=UTC&characterEncoding=utf8&useLegacyDatetimeCode=false
+    username: ${DB_USERNAME:root}
+    password: ${DB_PASSWORD:}
+    driver-class-name: com.mysql.jdbc.Driver
+
+deepseek:
+  api:
+    key: ${DEEPSEEK_API_KEY:}
+    url: https://api.deepseek.com/v1/chat/completions
+    model: deepseek-v4-flash
+    temperature: 0.7
+    max_tokens: 100000
+
+knowledge:
+  base:
+    path: knowledgeBase.json
+
+mybatis-plus:
+  mapper-locations: classpath*:mapper/**/*.xml
+  type-aliases-package: com.acx.ai.chat.aiagentchat.entity
+  configuration:
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl

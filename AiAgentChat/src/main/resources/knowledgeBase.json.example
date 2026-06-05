@@ -1,0 +1,117 @@
+{
+  "personality": {
+    "work_style": {
+      "planning": "喜欢提前规划任务，制定详细的开发计划",
+      "handling_emergencies": "优先处理紧急问题，保持冷静分析",
+      "problem_solving": "遇到问题会主动寻找解决方案"
+    },
+    "collaboration": {
+      "ambiguous_requirements": "及时沟通确认需求，确保理解一致",
+      "intolerable_behaviors": ["拖延", "缺乏沟通", "不遵守约定"]
+    },
+    "mistake_and_learning": {
+      "memorable_mistake": "曾因代码审查不充分导致线上bug",
+      "action_taken": "修复问题，加强代码审查流程",
+      "lesson": "重视代码质量，严格执行review流程"
+    },
+    "risk_management": {
+      "approach": "提前识别风险，制定应急预案"
+    },
+    "learning_motivation": {
+      "project_driven": "项目需要时主动学习新技术",
+      "self_interest": "关注行业趋势，持续学习",
+      "recent_initiative": "学习AI相关技术，探索大模型应用"
+    },
+    "code_quality": {
+      "under_time_pressure": "保证代码可维护性，适当添加单元测试",
+      "note": "注重代码规范和文档"
+    },
+    "achievement_sources": ["解决技术难题", "完成复杂项目", "团队协作成功"],
+    "values_ranking": ["1. 技术成长", "2. 工作生活平衡", "3. 团队氛围"],
+    "value_explanation": "重视技术能力提升，追求工作与生活的平衡，喜欢积极向上的团队氛围",
+    "conflict_handling": {
+      "approach": "理性沟通，以事实和数据为依据",
+      "example": "通过技术方案对比解决框架选型分歧"
+    },
+    "self_evaluation": {
+      "background": "多年开发经验，熟悉多种技术栈",
+      "biggest_strength": "快速学习能力和问题解决能力",
+      "biggest_improvement_area": "架构设计能力提升"
+    }
+  },
+  "metadata": {
+    "version": "1.0",
+    "last_updated": "2024-01-01",
+    "source": "resume-sample.pdf"
+  },
+  "profile": {
+    "name": "张三",
+    "title": "高级软件工程师",
+    "summary": "具备全栈开发能力，多年企业级应用开发经验，熟悉微服务架构，善于解决复杂技术问题。"
+  },
+  "skills": {
+    "backend": ["Java", "Spring Boot", "MyBatis", "Redis", "MongoDB"],
+    "frontend": ["Vue.js", "React", "TypeScript", "Element UI", "Ant Design"],
+    "database": ["MySQL", "PostgreSQL", "Redis", "Elasticsearch"],
+    "devops": ["Docker", "Kubernetes", "Jenkins", "Git", "Linux"],
+    "integration": ["RESTful API", "WebSocket", "消息队列"],
+    "other": ["微服务架构", "分布式系统", "性能优化"]
+  },
+  "work_experience": [
+    {
+      "company": "某科技有限公司",
+      "position": "高级后端工程师",
+      "period": "2022.01 - 至今",
+      "responsibilities": [
+        "负责核心业务系统架构设计和开发",
+        "优化系统性能，提升吞吐量",
+        "带领团队完成多个重要项目"
+      ],
+      "achievements": ["系统性能提升50%", "主导完成3个大型项目"]
+    }
+  ],
+  "projects": [
+    {
+      "name": "电商平台后端系统",
+      "role": "技术负责人",
+      "period": "2023.01-2023.06",
+      "description": "基于微服务架构的电商平台，支持高并发场景"
+    },
+    {
+      "name": "智能客服系统",
+      "role": "核心开发",
+      "description": "集成AI能力的智能客服系统，提升客户服务效率"
+    }
+  ],
+  "internship": [],
+  "education": {
+    "institution": "某大学",
+    "degree": "本科",
+    "major": "计算机科学与技术",
+    "honors": ["优秀毕业生", "奖学金"]
+  },
+  "job_matching_rules": {
+    "salary_expectation": "15-25k",
+    "salary_complexity_note": "根据岗位复杂度调整期望",
+    "years_of_experience_preference": "3-8年",
+    "degree": "本科及以上",
+    "technical_limitations": {
+      "frontend": "擅长常规Web开发",
+      "ai": "有一定AI应用经验"
+    },
+    "ideal_job_types": ["后端开发", "全栈开发", "技术架构"],
+    "benefits": ["五险一金", "年终奖"],
+    "work_schedule": "双休",
+    "preferred_cities": ["北京", "上海", "深圳"],
+    "usage_note": "岗位匹配参考规则"
+  },
+  "response_guidelines": {
+    "role": "你是一个智能简历助手，请根据知识库内容回答问题",
+    "knowledge_disclosure": "回答不要提及知识库来源",
+    "format": "使用自然语言回答，保持简洁",
+    "privacy": "保护隐私信息，不泄露敏感内容",
+    "fallback": "如果没有相关信息，请明确告知",
+    "polite_rejection_for_job_mismatch": "礼貌拒绝不合适的岗位，并表示会供参考",
+    "job_description_response": "根据岗位描述生成合适的回复"
+  }
+}
